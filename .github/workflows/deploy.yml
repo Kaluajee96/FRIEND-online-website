@@ -21,10 +21,10 @@ jobs:
       - name: Download latest public mod builds
         run: |
           mkdir -p downloads
-          curl --fail --location --retry 3 "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.1.jar" --output "downloads/friend-online-fabric-0.1.0+mc1.21.1.jar"
-          curl --fail --location --retry 3 "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.11.jar" --output "downloads/friend-online-fabric-0.1.0+mc1.21.11.jar"
-          test -s "downloads/friend-online-fabric-0.1.0+mc1.21.1.jar"
-          test -s "downloads/friend-online-fabric-0.1.0+mc1.21.11.jar"
+          curl --fail --location --retry 3 "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.1.jar" --output "downloads/friend-online-fabric-1.21.1.jar"
+          curl --fail --location --retry 3 "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.11.jar" --output "downloads/friend-online-fabric-1.21.11.jar"
+          test -s "downloads/friend-online-fabric-1.21.1.jar"
+          test -s "downloads/friend-online-fabric-1.21.11.jar"
       - name: Publish static site to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
         with:
