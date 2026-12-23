@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: "17 2 * * *"
 
 permissions:
   contents: write
@@ -20,18 +18,7 @@ jobs:
     steps:
       - name: Checkout website source
         uses: actions/checkout@v4
-      - name: Download latest Minecraft JAR files into the website
-        run: |
-          mkdir -p downloads
-          curl --fail --location --retry 3 --retry-delay 3 \
-            "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.1.jar" \
-            --output "downloads/friend-online-fabric-0.1.0+mc1.21.1.jar"
-          curl --fail --location --retry 3 --retry-delay 3 \
-            "https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/releases/download/latest/friend-online-fabric-0.1.0%2Bmc1.21.11.jar" \
-            --output "downloads/friend-online-fabric-0.1.0+mc1.21.11.jar"
-          test -s "downloads/friend-online-fabric-0.1.0+mc1.21.1.jar"
-          test -s "downloads/friend-online-fabric-0.1.0+mc1.21.11.jar"
-      - name: Publish static site and JAR downloads to gh-pages
+      - name: Publish static site to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
