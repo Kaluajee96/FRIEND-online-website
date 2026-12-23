@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">FRIEND online voxel adventure scene</title><desc id="desc">Two block-style friends exploring a glowing voxel world at sunset.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111a3a"/><stop offset=".52" stop-color="#6e5b9a"/><stop offset="1" stop-color="#ffb36e"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#4dc9dd"/><stop offset="1" stop-color="#155475"/></linearGradient>
+ <linearGradient id="portal" x2="1" y2="1"><stop stop-color="#b989ff"/><stop offset="1" stop-color="#592bcc"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1440" height="900" fill="url(#sky)"/>
+<circle cx="1135" cy="220" r="112" fill="#ffe4a4" opacity=".75"/>
+<circle cx="1135" cy="220" r="160" fill="#ffc77a" opacity=".27" filter="url(#glow)"/>
+<g fill="#f6c3a1" opacity=".55"><path d="M80 170h250v32H80zM130 135h145v35H130zM870 110h210v32H870zM925 78h116v32H925z"/></g>
+<path d="M0 475 150 345 245 390 390 235 510 370 640 205 790 370 930 270 1040 365 1180 250 1440 420V900H0Z" fill="#34466b"/>
+<path d="m260 380 130-145 120 135-76-36-46 34-40-19-40 48zM520 370 640 205l150 165-80-41-55 34-55-30-40 42zM1050 365l130-115 130 170-78-40-52 36-48-23z" fill="#b6d4e6"/>
+<path d="M0 540 180 420 285 480 420 365 560 475 710 350 840 500 1010 380 1140 510 1300 385 1440 490V900H0Z" fill="#243c3b"/>
+<g fill="#2d6046"><path d="M0 500h115v85H0zM65 455h55v55H65zM175 492h100v85H175zM285 475h70v70h-70zM370 495h105v75H370zM870 485h90v80h-90zM980 460h80v80h-80zM1220 475h110v90h-110zM1335 440h70v70h-70z"/></g>
+<g fill="#4e915e"><path d="M0 490h85v40H0zM175 480h70v40h-70zM365 480h70v35h-70zM865 470h80v35h-80zM985 445h65v35h-65zM1220 460h90v35h-90z"/></g>
+<path d="M0 635 250 560 480 620 720 570 910 620 1170 545 1440 600V900H0Z" fill="#477b48"/>
+<path d="M0 765 265 665 510 720 725 648 970 714 1200 635 1440 705V900H0Z" fill="#2b563b"/>
+<path d="M360 900 545 730 765 715 950 900Z" fill="url(#water)"/>
+<path d="M490 900 620 770 800 750 900 900Z" fill="#79d9dc" opacity=".24"/>
+<g fill="#8fc5a2"><path d="M0 700h140v30H0zM160 660h100v30H160zM1160 700h125v28h-125zM1320 662h120v32h-120z"/></g>
+<!-- village -->
+<g stroke="#3c3b4b" stroke-width="9" stroke-linejoin="round">
+ <path d="M100 570h145v118H100z" fill="#d59a63"/><path d="m80 575 92-78 100 78z" fill="#5d4750"/><path d="M150 620h35v68h-35z" fill="#553d3b"/><path d="M212 600h22v34h-22z" fill="#ffe19a" stroke="none"/>
+ <path d="M275 545h116v96H275z" fill="#c77e56"/><path d="m254 549 80-67 84 67z" fill="#514558"/><path d="M315 580h30v61h-30z" fill="#573e39"/>
+ <path d="M1090 570h140v112h-140z" fill="#be8758"/><path d="m1070 575 90-85 91 85z" fill="#554459"/><path d="M1145 620h32v62h-32z" fill="#4d3837"/>
+</g>
+<!-- voxel bridge -->
+<g fill="#7d8f9e"><path d="M370 730h70v30h-70zM440 700h70v30h-70zM510 685h70v30h-70zM580 685h70v30h-70zM650 700h70v30h-70zM720 730h70v30h-70z"/></g>
+<g fill="#d8bd84"><path d="M375 718h18v18h-18zM445 688h18v18h-18zM515 673h18v18h-18zM585 673h18v18h-18zM655 688h18v18h-18zM725 718h18v18h-18z"/></g>
+<!-- portal -->
+<g transform="translate(1260 390)">
+ <rect x="0" y="0" width="115" height="190" fill="#171528" stroke="#101324" stroke-width="18"/>
+ <rect x="17" y="17" width="81" height="156" fill="url(#portal)"/>
+ <path d="M31 30 86 58 42 91 91 126 34 153" fill="none" stroke="#d4b5ff" stroke-width="12" opacity=".85"/>
+</g>
+<!-- glowing trees -->
+<g><path d="M70 570h26v120H70z" fill="#6b4b40"/><path d="M28 510h110v75H28zM46 465h82v55H46z" fill="#e48fae"/><path d="M1010 530h26v100h-26z" fill="#74503b"/><path d="M968 455h112v78H968zM987 415h78v50h-78z" fill="#da8eac"/></g>
+<!-- two voxel friends -->
+<g transform="translate(630 390)" stroke="#18243a" stroke-width="10" stroke-linejoin="miter">
+ <!-- backpack -->
+ <path d="M-45 182h-60v160h60z" fill="#80604c"/>
+ <!-- left character legs -->
+ <path d="M-30 340h80v185h-80z" fill="#254e8b"/><path d="M50 340h78v185H50z" fill="#1b3b6d"/>
+ <path d="M-34 500h87v42h-87zM49 500h87v42H49z" fill="#273141"/>
+ <!-- body -->
+ <path d="M-48 154h185v190H-48z" fill="#2d77ca"/><path d="M-48 154h44v190h-44z" fill="#57a5e2"/>
+ <path d="M-93 172h46v150h-46z" fill="#cf906f"/><path d="M136 172h47v150h-47z" fill="#cf906f"/>
+ <!-- head -->
+ <path d="M-36 0h152v150H-36z" fill="#ce9875"/><path d="M-36 0h152v42H-36z" fill="#54392b"/>
+ <path d="M-6 66h30v25H-6zM67 66h30v25H67z" fill="#fff" stroke="none"/>
+ <path d="M5 70h20v20H5zM78 70h20v20H78z" fill="#4e86c7" stroke="none"/>
+ <path d="M27 112h45v12H27z" fill="#834f43" stroke="none"/>
+</g>
+<g transform="translate(915 420)" stroke="#172139" stroke-width="10" stroke-linejoin="miter">
+ <path d="M-25 0h130v150H-25z" fill="#d39b7a"/><path d="M-25 0h130v41H-25z" fill="#47332c"/>
+ <path d="M-25 0h31v150h-31zM74 0h31v150H74z" fill="#eceef1"/>
+ <path d="M1 0h79v22H1z" fill="#f5f6f8" stroke="none"/>
+ <path d="M0 65h29v22H0zM59 65h29v22H59z" fill="#fff" stroke="none"/>
+ <path d="M7 69h18v18H7zM65 69h18v18H65z" fill="#8d73dc" stroke="none"/>
+ <path d="M27 113h44v12H27z" fill="#8b5b4f" stroke="none"/>
+ <path d="M-17 155h117v172H-17z" fill="#753bd0"/><path d="M-17 155h29v172h-29z" fill="#b99be9"/>
+ <path d="M-60 172h43v138h-43z" fill="#d39b7a"/><path d="M100 160h42v145h-42z" fill="#d39b7a"/>
+ <path d="M-17 325h55v185h-55zM38 325h62v185H38z" fill="#202a45"/>
+ <path d="M-17 488h55v38h-55zM38 488h62v38H38z" fill="#eee8f4"/>
+</g>
+<!-- foreground flowers -->
+<g fill="#ffe18f"><path d="M260 778h14v42h-14zM242 775h50v14h-50zM1040 795h13v42h-13zM1022 790h50v14h-50z"/></g>
+<g fill="#ff75a9"><path d="M261 750h15v15h-15zM1040 765h15v15h-15z"/></g>
+<rect y="860" width="1440" height="40" fill="#142a30" opacity=".3"/>
+</svg>

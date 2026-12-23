@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaluajee96.github.io/FRIEND-online-website/sitemap.xml
