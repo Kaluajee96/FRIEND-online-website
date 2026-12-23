@@ -1,123 +1,197 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090e1c">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1b">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="description" content="Looking for an add friend Minecraft mod? FRIEND online is a Minecraft Java Fabric mod to add friends by username, see online status and invite friends to your world.">
+<meta name="description" content="Looking for an add friend Minecraft mod? FRIEND online is a Minecraft Java Fabric mod to find registered players by username, preview real Minecraft skins, see who is online and invite friends to play together.">
 <link rel="canonical" href="https://kaluajee96.github.io/FRIEND-online-website/">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FRIEND online">
 <meta property="og:url" content="https://kaluajee96.github.io/FRIEND-online-website/">
-<meta property="og:title" content="Add Friend Minecraft Mod | FRIEND online">
-<meta property="og:description" content="Add friends in Minecraft Java, see who is online and invite friends to play together with the FRIEND online Fabric mod.">
-<meta property="og:image" content="https://kaluajee96.github.io/FRIEND-online-website/social-preview.svg">
+<meta property="og:title" content="Add Friend Minecraft Mod for Java | FRIEND online">
+<meta property="og:description" content="Find players by Minecraft username, see real skins and play together with the FRIEND online Fabric mod.">
+<meta property="og:image" content="https://kaluajee96.github.io/FRIEND-online-website/assets/voxel-adventure.svg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Add Friend Minecraft Mod | FRIEND online">
-<meta name="twitter:description" content="A Minecraft Java Fabric mod for friends, online status and world invites.">
-<meta name="twitter:image" content="https://kaluajee96.github.io/FRIEND-online-website/social-preview.svg">
+<meta name="twitter:title" content="Add Friend Minecraft Mod for Java | FRIEND online">
+<meta name="twitter:description" content="Find Minecraft players by username, see their skins and send friend invites.">
 <title>Add Friend Minecraft Mod for Java | FRIEND online</title>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "FRIEND online",
-  "applicationCategory": "GameApplication",
-  "operatingSystem": "Windows, macOS, Linux",
-  "url": "https://kaluajee96.github.io/FRIEND-online-website/",
-  "description": "A Minecraft Java Fabric mod for adding friends by username, viewing online status and inviting accepted friends to play together.",
-  "softwareRequirements": "Minecraft Java Edition, Fabric Loader and Fabric API",
-  "isAccessibleForFree": true
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"FRIEND online",
+ "applicationCategory":"GameApplication",
+ "operatingSystem":"Windows, macOS, Linux",
+ "url":"https://kaluajee96.github.io/FRIEND-online-website/",
+ "description":"A Minecraft Java Fabric mod for finding registered players by username, viewing real Minecraft skins and online status, adding friends and inviting them to play.",
+ "softwareRequirements":"Minecraft Java Edition, Fabric Loader, Fabric API and a compatible FRIEND online backend",
+ "isAccessibleForFree":true
 }
 </script>
 <style>
-:root{--bg:#090e1c;--panel:#111b30;--panel2:#0d1729;--line:#263650;--txt:#f5f7ff;--muted:#aab6cf;--purple:#8b75ff;--cyan:#5bd7eb;--green:#72e6ab;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--txt);background:radial-gradient(ellipse at 80% -10%,#5145a944,transparent 38%),radial-gradient(ellipse at 5% 40%,#1b9da522,transparent 30%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:#090e1cdb;border-bottom:1px solid #ffffff16;backdrop-filter:blur(14px)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;gap:11px;align-items:center;font-weight:900;font-size:18px;letter-spacing:-.04em}.logo{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),#4bbfe3);font-size:22px;box-shadow:0 8px 25px #7b66ff55}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.16em;margin-top:-4px}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px;font-weight:700}.navlinks a:hover{color:#fff}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:12px;font-size:14px;font-weight:850;border:1px solid transparent;transition:.2s;cursor:pointer}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.primary{background:linear-gradient(115deg,#8c70ff,#597ce9);box-shadow:0 12px 30px #7463ee44}.secondary{background:#111d32;border-color:#ffffff20}.lang{border:1px solid #ffffff24;border-radius:99px;background:#111d32;color:#fff;padding:9px 13px;font-weight:800;cursor:pointer}
-.hero{padding:92px 0 78px}.heroGrid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid #72e6ab44;background:#17332688;color:#a9f3c8;border-radius:99px;padding:7px 12px;font-size:11px;font-weight:850;letter-spacing:.1em}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 14px var(--green)}h1{font-size:clamp(43px,6vw,74px);line-height:1.04;letter-spacing:-.065em;margin:22px 0}.grad{background:linear-gradient(100deg,#b8aaff,#61ddf0);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:620px;color:var(--muted);font-size:17px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0 17px}.small{font-size:12px;color:#8796b3}.preview{min-height:380px;display:grid;place-items:center;position:relative}.orb{position:absolute;width:310px;height:310px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#9484ff,#4a45ad 40%,#1e3a60 68%,transparent 72%);filter:drop-shadow(0 0 65px #7067ef66)}.game{position:relative;width:min(100%,390px);padding:20px;border:1px solid #a9caff40;border-radius:22px;background:linear-gradient(145deg,#1b2946f2,#0a1427f2);box-shadow:0 35px 90px #0009;transform:rotate(2deg)}.gameTop{display:flex;justify-content:space-between;color:#bdc8df;font-size:12px}.live{color:#82ecb3;font-weight:900}.scene{height:185px;margin:17px 0;border-radius:14px;position:relative;overflow:hidden;background:linear-gradient(#263e67 0%,#54828c 54%,#344d4b 55%,#1b2b3d 100%)}.scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 12%,#a2bd91 12% 21%,transparent 21% 70%,#9bb68d 70% 80%,transparent 80%);opacity:.5}.cube{position:absolute;width:52px;height:52px;bottom:35px;left:24%;background:#8ba96f;border:5px solid #688756;box-shadow:inset -8px -8px #526c4a}.cube.b{left:66%;background:#b88967;border-color:#8d684d;box-shadow:inset -8px -8px #74523e}.minecraft-player{position:absolute;width:104px;height:148px;bottom:4px;left:50%;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 8px 7px #06111e99);image-rendering:pixelated}.minecraft-player svg{width:100%;height:100%;display:block;overflow:visible}.friend{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff17;padding:10px 0;font-size:12px}.online{color:#83eab0;font-size:10px}.section{padding:78px 0}.head{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:#91d8e9;font-size:11px;font-weight:900;letter-spacing:.18em}.head h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.045em;line-height:1.16;margin:11px 0}.head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card,.version,.step,.faq{border:1px solid #ffffff18;border-radius:18px;background:linear-gradient(145deg,#142039,#0d1729);padding:22px}.ico{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#8974ff22;color:#c1b7ff;font-size:21px}.card h3{font-size:16px;margin:15px 0 5px}.card p,.step p{font-size:13px;color:var(--muted);margin:0;line-height:1.75}.downloads{background:linear-gradient(180deg,transparent,#17183266,transparent)}.versions{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:850px;margin:auto}.version h3{font-size:23px;margin:3px 0}.version p{font-size:13px;color:var(--muted)}.version .btn{width:100%}.note{text-align:center;color:var(--muted);font-size:12px;max-width:760px;margin:20px auto}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.num{font-size:11px;color:#afa4ff;font-weight:900;letter-spacing:.15em}.step h3{font-size:15px;margin:9px 0 5px}.notice{max-width:900px;margin:22px auto 0;padding:16px 18px;border:1px solid #d6ae5544;background:#34291877;border-radius:14px;color:#eadbb7;font-size:13px}.notice b{color:#ffe7a4}.two{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}.play{padding:25px;border:1px solid #ffffff18;border-radius:18px;background:#111d32}.play h3{margin:0 0 8px}.play p{color:var(--muted);font-size:14px;margin:0}.faqs{max-width:850px;margin:auto;display:grid;gap:10px}.faq summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:10px}.faq summary:after{content:"+";color:#b5a9ff;font-size:20px}.faq[open] summary:after{content:"−"}.faq p{color:var(--muted);font-size:13px;margin:12px 0 0}footer{border-top:1px solid #ffffff18;padding:28px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footnav{display:flex;gap:18px}
-@media(max-width:900px){.heroGrid{grid-template-columns:1fr;gap:8px}.preview{min-height:330px}.cards,.steps{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.hero{padding-top:65px}}
-@media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{height:65px}.nav .primary{display:none}.hero{padding:54px 0 38px}h1{font-size:46px}.lead{font-size:15px}.preview{min-height:300px}.orb{width:250px;height:250px}.game{padding:15px}.scene{height:155px}.section{padding:55px 0}.cards,.steps,.versions,.two{grid-template-columns:1fr}.actions .btn{width:100%}.head{margin-bottom:27px}}
+:root{--bg:#080e1b;--panel:#111d32;--panel2:#0d1729;--line:#263751;--text:#f5f7ff;--muted:#a9b7d0;--purple:#8b75ff;--cyan:#55d7ee;--green:#72e6a8;--gold:#f1d16d;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 78% -10%,#5a4ebf35,transparent 36%),radial-gradient(ellipse at 7% 38%,#1b9da51b,transparent 34%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+.topbar{position:sticky;top:0;z-index:20;background:#080e1bdd;border-bottom:1px solid #ffffff14;backdrop-filter:blur(16px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:900;letter-spacing:-.04em}.brand-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),#4cc7e8);box-shadow:0 8px 28px #7466ed55;font-weight:1000;font-size:22px}.brand small{display:block;font-size:9px;letter-spacing:.17em;color:var(--muted);margin-top:-4px}.navlinks{display:flex;gap:24px;color:var(--muted);font-weight:700;font-size:13px}.navlinks a:hover{color:white}.navcta{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:12px;font-size:14px;font-weight:850;border:1px solid transparent;transition:transform .2s,filter .2s;cursor:pointer}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{color:white;background:linear-gradient(115deg,#8d70ff,#587de9);box-shadow:0 12px 28px #7264ef3c}.secondary{background:#111e34;border-color:#ffffff21;color:var(--text)}.outline{border-color:#ffffff31;background:#ffffff08}
+.hero{padding:78px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border-radius:99px;border:1px solid #72e6a844;background:#17332688;color:#a9f3c8;font-size:11px;font-weight:850;letter-spacing:.11em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}h1{font-size:clamp(42px,5.7vw,70px);line-height:1.02;letter-spacing:-.065em;margin:21px 0 18px}.gradient{background:linear-gradient(100deg,#b9a9ff,#62dff1);background-clip:text;-webkit-background-clip:text;color:transparent}.lead{font-size:17px;color:var(--muted);line-height:1.8;max-width:610px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:27px 0 18px}.meta{font-size:12px;color:#8e9db7}.hero-art{position:relative;border-radius:25px;overflow:hidden;border:1px solid #a9c6ed38;box-shadow:0 35px 95px #0008;isolation:isolate}.hero-art:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#08101dcc);z-index:0;pointer-events:none}.hero-art img{width:100%;height:390px;object-fit:cover;object-position:center}.art-label{position:absolute;left:20px;bottom:18px;z-index:1;display:flex;gap:9px;align-items:center;font-size:12px;font-weight:800;text-shadow:0 2px 8px #000}
+.trust-row{border-top:1px solid #ffffff13;border-bottom:1px solid #ffffff13;background:#0e1829a8}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:18px 0}.trust-item{display:flex;align-items:center;gap:11px;color:#d9e2f3;font-size:13px;font-weight:750}.trust-icon{width:34px;height:34px;border-radius:10px;background:#8b75ff20;display:grid;place-items:center;color:#c4b9ff;font-size:18px}
+.section{padding:82px 0}.section.alt{background:linear-gradient(180deg,transparent,#111a2c88,transparent)}.section-head{text-align:center;max-width:730px;margin:0 auto 40px}.kicker{font-size:11px;font-weight:900;letter-spacing:.18em;color:#9fdbed;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-.05em;margin:11px 0}.section-head p{color:var(--muted);margin:0;font-size:15px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:24px;border:1px solid #ffffff17;border-radius:18px;background:linear-gradient(145deg,#14223a,#0d1729);min-height:198px}.feature-icon{width:46px;height:46px;border-radius:14px;background:#8b75ff23;color:#c5baff;display:grid;place-items:center;font-size:22px}.feature h3{font-size:17px;margin:16px 0 7px}.feature p{font-size:13px;color:var(--muted);margin:0;line-height:1.75}
+.directory-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:40px}.directory-copy h2{text-align:left}.directory-copy p{color:var(--muted);font-size:15px}.check-list{list-style:none;padding:0;margin:22px 0;display:grid;gap:11px}.check-list li{display:flex;gap:10px;align-items:flex-start;color:#dce5f5;font-size:14px}.check{color:var(--green);font-weight:900}.preview-frame{border:1px solid #9fb9e13d;border-radius:19px;overflow:hidden;background:#0b1424;box-shadow:0 28px 65px #0006}.preview-frame img{width:100%;height:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:23px;border:1px solid #ffffff17;border-radius:18px;background:#111d32}.step-number{font-size:11px;letter-spacing:.16em;color:#b6aaff;font-weight:900}.step h3{font-size:16px;margin:12px 0 6px}.step p{margin:0;font-size:13px;color:var(--muted)}
+.downloads{background:linear-gradient(180deg,transparent,#16183275,transparent)}.version-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:880px;margin:auto}.version{padding:27px;border-radius:18px;border:1px solid #ffffff1b;background:linear-gradient(145deg,#15223b,#0d1729)}.version-badge{color:#a99eff;font-size:11px;font-weight:900;letter-spacing:.14em}.version h3{font-size:23px;margin:5px 0}.version p{font-size:13px;color:var(--muted);margin:0 0 20px}.version .btn{width:100%}.download-note{max-width:800px;text-align:center;margin:20px auto 0;color:var(--muted);font-size:12px}
+.gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}.gallery-card{position:relative;overflow:hidden;border-radius:19px;border:1px solid #ffffff1d;background:#111d32}.gallery-card img{width:100%;height:100%;object-fit:cover;min-height:265px}.gallery-card.small img{min-height:265px}.gallery-caption{position:absolute;left:18px;bottom:15px;right:18px;color:white;font-size:13px;font-weight:800;text-shadow:0 2px 9px #000}
+.requirements{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.requirement{padding:22px;border:1px solid #ffffff17;border-radius:16px;background:#101c30}.requirement strong{display:block;margin-bottom:4px}.requirement span{color:var(--muted);font-size:13px}
+.notice{max-width:920px;margin:24px auto 0;border:1px solid #d3ae5540;background:#3026187a;border-radius:15px;padding:17px 19px;color:#e9d8b4;font-size:13px}.notice strong{color:#ffe3a0}
+.faq-list{max-width:880px;margin:auto;display:grid;gap:11px}.faq{border:1px solid #ffffff19;border-radius:15px;padding:19px 21px;background:#111d32}.faq summary{display:flex;justify-content:space-between;gap:18px;list-style:none;cursor:pointer;font-weight:800}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:21px;color:#b7aaff}.faq[open] summary:after{content:"−"}.faq p{margin:13px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
+.final-cta{padding:55px;border-radius:24px;border:1px solid #a89aff33;background:radial-gradient(ellipse at 80% 0%,#5a53aa55,transparent 55%),linear-gradient(135deg,#182744,#0d1729);text-align:center}.final-cta h2{margin-top:0}.final-cta p{max-width:660px;margin:0 auto 22px;color:var(--muted)}
+footer{border-top:1px solid #ffffff18;padding:30px 0;color:var(--muted);font-size:12px}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:white}
+@media(max-width:980px){.navlinks{display:none}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-art img{height:360px}.directory-grid{grid-template-columns:1fr;gap:25px}.steps{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.wrap{width:calc(100% - 28px)}.nav{height:66px}.brand{font-size:16px}.navcta .btn{display:none}.hero{padding:52px 0 44px}h1{font-size:44px}.lead{font-size:15px}.hero-art img{height:270px}.trust-grid{grid-template-columns:repeat(2,1fr)}.section{padding:58px 0}.features,.version-grid,.steps,.gallery,.requirements{grid-template-columns:1fr}.feature{min-height:0}.final-cta{padding:32px 20px}.hero-actions .btn{width:100%}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span class="logo">F</span><span>FRIEND online<small>MINECRAFT • PLAY TOGETHER</small></span></a>
-<nav class="navlinks"><a href="#features" data-hi="फीचर्स" data-en="Features">फीचर्स</a><a href="#download" data-hi="डाउनलोड" data-en="Download">डाउनलोड</a><a href="#install" data-hi="इंस्टॉल गाइड" data-en="Install guide">इंस्टॉल गाइड</a><a href="#faq" data-hi="सवाल-जवाब" data-en="FAQ">सवाल-जवाब</a></nav>
-<div style="display:flex;gap:10px;align-items:center"><button id="lang" class="lang">EN</button><a class="btn primary" href="#download" data-hi="Mod डाउनलोड ↗" data-en="Get the mod ↗">Mod डाउनलोड ↗</a></div>
-</div></header>
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="#home"><span class="brand-icon">F</span><span>FRIEND online<small>ADD FRIEND • PLAY TOGETHER</small></span></a>
+  <nav class="navlinks" aria-label="Main navigation"><a href="#features">Features</a><a href="#players">Players</a><a href="#download">Download</a><a href="#install">Install Guide</a><a href="#faq">FAQ</a></nav>
+  <div class="navcta"><a class="btn primary" href="#download">Download Mod <span aria-hidden="true">↗</span></a></div>
+ </div>
+</header>
 <main id="home">
-<section class="hero"><div class="wrap heroGrid"><div>
-<span class="pill"><i class="dot"></i>MINECRAFT JAVA • FABRIC CLIENT MOD</span>
-<h1 data-hi="तुम्हारी Minecraft दुनिया।<br><span class='grad'>तुम्हारे दोस्त।</span>" data-en="Your Minecraft world.<br><span class='grad'>Your friends.</span>">तुम्हारी Minecraft दुनिया।<br><span class="grad">तुम्हारे दोस्त।</span></h1>
-<p class="lead" data-hi="दोस्तों को जोड़ो, कौन online है देखो, world invite भेजो और compatible FRIEND online relay server के जरिए Minecraft में साथ खेलो।" data-en="Add friends, see who's online, send world invites and connect through a compatible FRIEND online relay server — right inside Minecraft.">दोस्तों को जोड़ो, कौन online है देखो, world invite भेजो और compatible FRIEND online relay server के जरिए Minecraft में साथ खेलो।</p>
-<div class="actions"><a class="btn primary" href="#download" data-hi="↓ FRIEND online डाउनलोड करें" data-en="↓ Download FRIEND online">↓ FRIEND online डाउनलोड करें</a><a class="btn secondary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">GitHub ↗</a></div>
-<div class="small" data-hi="Minecraft Java + Fabric • Supported builds: 1.21.1 और 1.21.11" data-en="Minecraft Java + Fabric • Supported builds: 1.21.1 and 1.21.11">Minecraft Java + Fabric • Supported builds: 1.21.1 और 1.21.11</div>
-</div><div class="preview"><div class="orb"></div><div class="game"><div class="gameTop"><b>FRIEND ONLINE</b><span class="live">● LIVE UI PREVIEW</span></div><div class="scene"><i class="cube"></i><i class="cube b"></i><span class="minecraft-player" role="img" aria-label="Minecraft-style Steve player character"><svg viewBox="0 0 112 154" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" aria-hidden="true">
-<g stroke="#18233a" stroke-width="2" stroke-linejoin="miter">
-  <path d="M27 12 38 5h43l11 8v42l-11 8H38l-11-8z" fill="#8b593c"/>
-  <path d="M27 13 38 5h43l11 8-11 7H38z" fill="#5a3928" stroke="none"/>
-  <path d="M27 13h11v38H27zM81 13h11v38H81z" fill="#68432e" stroke="none"/>
-  <path d="M38 20h43v37H38z" fill="#c98d68"/>
-  <path d="M38 20h8v37h-8z" fill="#dba27b" stroke="none"/>
-  <path d="M45 34h8v6h-8zM68 34h8v6h-8z" fill="#fff" stroke="none"/>
-  <path d="M48 35h5v5h-5zM71 35h5v5h-5z" fill="#477bba" stroke="none"/>
-  <path d="M56 43h9v5h-9z" fill="#a96d52" stroke="none"/>
-  <path d="M49 51h22v5H49z" fill="#74452f" stroke="none"/>
-  <path d="M31 63 41 57h40l10 6v38H31z" fill="#3674c6"/>
-  <path d="M31 63 41 57h8v44H31z" fill="#4c8cdb" stroke="none"/>
-  <path d="M81 63h10v38H81z" fill="#244f91" stroke="none"/>
-  <path d="M13 65h18v34H13z" fill="#c98d68"/>
-  <path d="M13 65h7v34h-7z" fill="#dfa27a" stroke="none"/>
-  <path d="M91 65h13v34H91z" fill="#b97959"/>
-  <path d="M31 101h29v39H31z" fill="#31517f"/>
-  <path d="M60 101h31v39H60z" fill="#263f68"/>
-  <path d="M31 133h29v8H31zM60 133h31v8H60z" fill="#253044"/>
-  <path d="M13 99h18v8H13zM91 99h13v8H91z" fill="#a86d50" stroke="none"/>
-</g>
-</svg></span></div><div class="friend"><b>◉ Steve</b><span class="online">● Online</span></div><div class="friend"><b>◉ Alex</b><span class="online">● In-game</span></div><div class="friend"><b>◉ Builder_07</b><span style="color:#9ba9c2;font-size:10px">Offline</span></div></div></div></div></section>
-<section class="section" id="features"><div class="wrap"><div class="head"><span class="kicker">MADE FOR YOUR CREW</span><h2 data-hi="सिर्फ Friends List नहीं।" data-en="More than a friends list.">सिर्फ Friends List नहीं।</h2><p data-hi="अपने दोस्तों को खोजो और एक ही game में जुड़ो।" data-en="Find your people and get into the same game.">अपने दोस्तों को खोजो और एक ही game में जुड़ो।</p></div><div class="cards">
-<article class="card"><div class="ico">♙</div><h3 data-hi="Friends और Requests" data-en="Friends & requests">Friends और Requests</h3><p data-hi="Username से खिलाड़ी खोजो, request भेजो और अपनी friend list संभालो।" data-en="Find players by username, send requests and manage your friend list.">Username से खिलाड़ी खोजो, request भेजो और अपनी friend list संभालो।</p></article>
-<article class="card"><div class="ico">◉</div><h3 data-hi="Online Status" data-en="Online presence">Online Status</h3><p data-hi="देखो कौन online है और कौन Minecraft world में खेल रहा है।" data-en="See whether friends are online or busy in a Minecraft world.">देखो कौन online है और कौन Minecraft world में खेल रहा है।</p></article>
-<article class="card"><div class="ico">✉</div><h3 data-hi="Game Invites" data-en="Game invites">Game Invites</h3><p data-hi="Accepted friend को अपनी singleplayer world या current server में invite करो।" data-en="Invite an accepted friend to your singleplayer world or current server.">Accepted friend को अपनी singleplayer world या current server में invite करो।</p></article>
-<article class="card"><div class="ico">⇄</div><h3 data-hi="World Relay" data-en="World relay">World Relay</h3><p data-hi="Compatible relay backend से दोस्त का connection जोड़ो, host का direct IP guest को बताए बिना।" data-en="Route a friend's connection through a compatible relay backend without sharing the host's direct IP with the guest.">Compatible relay backend से दोस्त का connection जोड़ो, host का direct IP guest को बताए बिना।</p></article>
-</div></div></section>
-<section class="section" id="add-friend-minecraft-mod">
-  <div class="wrap">
-    <div class="head">
-      <span class="kicker">MINECRAFT JAVA • FABRIC</span>
-      <h2>Add Friend Minecraft Mod for Minecraft Java Edition</h2>
-      <p>FRIEND online helps you add friends to Minecraft Java by username, check who is online and invite accepted friends to play together.</p>
-    </div>
-    <div class="play" style="max-width:900px;margin:auto">
-      <p><strong>Looking for an add friend Minecraft mod?</strong> FRIEND online is a Fabric client mod for supported Minecraft Java versions 1.21.1 and 1.21.11. Open FRIEND online from the Minecraft title screen or pause menu, register an account on a compatible FRIEND online backend, search for a player's username and send a friend request. Once the request is accepted, you can see your friend's online status and send a world or server invitation.</p>
-      <p style="margin-top:12px">To play together, both players need the matching mod version, Fabric Loader, Fabric API and access to the same compatible FRIEND online WebSocket backend. The project does not currently provide a public hosted backend, and live two-player joining still needs final in-game verification.</p>
-      <p style="margin-top:12px"><a href="#download"><strong>Download the FRIEND online Minecraft friend mod</strong></a> for your Minecraft version, or <a href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">view the source code on GitHub</a>.</p>
-    </div>
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div>
+    <span class="eyebrow"><span class="dot"></span> MINECRAFT JAVA • FABRIC MOD</span>
+    <h1>Add Friends in Minecraft.<br><span class="gradient">Play Together.</span></h1>
+    <p class="lead">Find registered Minecraft players by username, see their real Java skins, check who is online and invite accepted friends to your world. All from inside Minecraft.</p>
+    <div class="hero-actions"><a class="btn primary" href="#download">↓ Download FRIEND online</a><a class="btn secondary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">View Source Code ↗</a></div>
+    <p class="meta">Supports Minecraft Java 1.21.1 and 1.21.11 • Fabric Loader • Fabric API required</p>
+   </div>
+   <div class="hero-art">
+    <img src="./assets/voxel-adventure.svg" alt="Two block-style Minecraft friends exploring a voxel world at sunset" width="1440" height="900">
+    <div class="art-label"><span class="dot"></span> FIND YOUR CREW. BUILD YOUR WORLD.</div>
+   </div>
   </div>
-</section>
-<section class="section downloads" id="download"><div class="wrap"><div class="head"><span class="kicker">DOWNLOAD</span><h2 data-hi="अपना Minecraft Version चुनो।" data-en="Choose your Minecraft version.">अपना Minecraft Version चुनो।</h2><p data-hi="Latest successful GitHub Actions build से सही ZIP डाउनलोड करो।" data-en="Download the matching ZIP from the latest successful GitHub Actions build.">Latest successful GitHub Actions build से सही ZIP डाउनलोड करो।</p></div>
-<div class="versions"><article class="version"><span class="kicker">FABRIC • JAVA</span><h3>Minecraft 1.21.1</h3><p data-hi="अपने 1.21.1 Fabric instance के लिए।" data-en="For your 1.21.1 Fabric instance.">अपने 1.21.1 Fabric instance के लिए।</p><a class="btn primary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/actions" target="_blank" rel="noopener" data-hi="Downloads खोलें ↗" data-en="Open downloads ↗">Downloads खोलें ↗</a></article>
-<article class="version"><span class="kicker">FABRIC • JAVA</span><h3>Minecraft 1.21.11</h3><p data-hi="अपने 1.21.11 Fabric instance के लिए।" data-en="For your 1.21.11 Fabric instance.">अपने 1.21.11 Fabric instance के लिए।</p><a class="btn primary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/actions" target="_blank" rel="noopener" data-hi="Downloads खोलें ↗" data-en="Open downloads ↗">Downloads खोलें ↗</a></article></div>
-<p class="note" data-hi="Latest successful run खोलो → Artifacts में सही version की ZIP डाउनलोड करो → Extract करके अंदर की .jar फाइल इस्तेमाल करो। Backend ZIP डाउनलोड मत करना।" data-en="Open the latest successful run → download the matching version ZIP from Artifacts → extract it and use the .jar inside. Do not download the backend ZIP for the Minecraft client.">Latest successful run खोलो → Artifacts में सही version की ZIP डाउनलोड करो → Extract करके अंदर की .jar फाइल इस्तेमाल करो। Backend ZIP डाउनलोड मत करना।</p>
-</div></section>
-<section class="section" id="install"><div class="wrap"><div class="head"><span class="kicker">QUICK SETUP</span><h2 data-hi="कुछ Steps में तैयार।" data-en="Up and running in a few steps.">कुछ Steps में तैयार।</h2><p data-hi="जिस Modrinth instance से Minecraft चलाते हो, उसी में mod install करो।" data-en="Install the mod in the exact Modrinth instance you use to launch Minecraft.">जिस Modrinth instance से Minecraft चलाते हो, उसी में mod install करो।</p></div>
-<div class="steps"><article class="step"><span class="num">STEP 01</span><h3 data-hi="Fabric चुनो" data-en="Use Fabric">Fabric चुनो</h3><p data-hi="उसी Minecraft version का Fabric instance खोलो।" data-en="Create or open a Fabric instance for the same Minecraft version.">उसी Minecraft version का Fabric instance खोलो।</p></article>
-<article class="step"><span class="num">STEP 02</span><h3 data-hi="Download और Extract" data-en="Download & extract">Download और Extract</h3><p data-hi="GitHub Actions से सही ZIP डाउनलोड करके extract करो।" data-en="Download the matching ZIP from GitHub Actions and extract it.">GitHub Actions से सही ZIP डाउनलोड करके extract करो।</p></article>
-<article class="step"><span class="num">STEP 03</span><h3 data-hi="JAR फाइल डालो" data-en="Add the JAR">JAR फाइल डालो</h3><p data-hi="Instance folder → mods खोलो। FRIEND online JAR और Fabric API डालो।" data-en="Open the instance folder → mods. Add the FRIEND online JAR and Fabric API.">Instance folder → mods खोलो। FRIEND online JAR और Fabric API डालो।</p></article>
-<article class="step"><span class="num">STEP 04</span><h3 data-hi="Launch और Connect" data-en="Launch & connect">Launch और Connect</h3><p data-hi="Minecraft चलाओ, FRIEND online खोलो और compatible backend URL भरो।" data-en="Launch Minecraft, open FRIEND online and enter your compatible backend URL.">Minecraft चलाओ, FRIEND online खोलो और compatible backend URL भरो।</p></article></div>
-<div class="notice"><b data-hi="जरूरी — Backend Server चाहिए:" data-en="Important — a backend server is required:">जरूरी — Backend Server चाहिए:</b> <span data-hi="FRIEND online का public hosted server अभी उपलब्ध नहीं है। Login, friends और world relay के लिए compatible FRIEND online WebSocket backend चाहिए। Live two-player Minecraft join का final test अभी बाकी है।" data-en="FRIEND online does not currently provide a public hosted server. Login, friends and world relay need a compatible FRIEND online WebSocket backend. The final live two-player Minecraft join test is still pending.">FRIEND online का public hosted server अभी उपलब्ध नहीं है। Login, friends और world relay के लिए compatible FRIEND online WebSocket backend चाहिए। Live two-player Minecraft join का final test अभी बाकी है।</span></div>
-</div></section>
-<section class="section"><div class="wrap"><div class="head"><span class="kicker">PLAY TOGETHER</span><h2 data-hi="Invite करो। Accept करो। Explore करो।" data-en="Invite. Accept. Explore.">Invite करो। Accept करो। Explore करो।</h2></div><div class="two"><article class="play"><h3 data-hi="अपनी World Host करो" data-en="Host a world">अपनी World Host करो</h3><p data-hi="Singleplayer world खोलो, pause करो, FRIEND online खोलकर accepted friend को World invite भेजो।" data-en="Open your singleplayer world, pause the game, open FRIEND online and send a World invite to an accepted friend.">Singleplayer world खोलो, pause करो, FRIEND online खोलकर accepted friend को World invite भेजो।</p></article><article class="play"><h3 data-hi="दोस्त की World Join करो" data-en="Join a friend">दोस्त की World Join करो</h3><p data-hi="Title screen से FRIEND online खोलो, Invites में जाओ और pending World invite accept करो।" data-en="Open FRIEND online from the title screen, go to Invites and accept the pending World invite.">Title screen से FRIEND online खोलो, Invites में जाओ और pending World invite accept करो।</p></article></div></div></section>
-<section class="section" id="faq"><div class="wrap"><div class="head"><span class="kicker">FAQ</span><h2 data-hi="कुछ जरूरी सवाल।" data-en="A few useful answers.">कुछ जरूरी सवाल।</h2></div><div class="faqs">
-<details class="faq"><summary data-hi="Minecraft में दोस्त जोड़ने वाला यह mod कैसे काम करता है?" data-en="How does this add friend Minecraft mod work?">Minecraft में दोस्त जोड़ने वाला यह mod कैसे काम करता है?</summary><p data-hi="Minecraft Java में FRIEND online खोलो, username खोजो, friend request भेजो और request स्वीकार होने पर online status व game invite इस्तेमाल करो।" data-en="Open FRIEND online in Minecraft Java, search by username, send a friend request and use online status and game invites after the request is accepted.">Minecraft Java में FRIEND online खोलो, username खोजो, friend request भेजो और request स्वीकार होने पर online status व game invite इस्तेमाल करो।</p></details>
-<details class="faq"><summary data-hi="क्या FRIEND online Modrinth पर है?" data-en="Is FRIEND online on Modrinth yet?">क्या FRIEND online Modrinth पर है?</summary><p data-hi="अभी नहीं। फिलहाल ऊपर दिए GitHub Actions link से build डाउनलोड करो। Live in-game testing के बाद public Modrinth release किया जाएगा।" data-en="Not yet. For now, download the build from GitHub Actions. A public Modrinth release will come after live in-game testing.">अभी नहीं। फिलहाल ऊपर दिए GitHub Actions link से build डाउनलोड करो। Live in-game testing के बाद public Modrinth release किया जाएगा।</p></details>
-<details class="faq"><summary data-hi="क्या Fabric API चाहिए?" data-en="Do I need Fabric API?">क्या Fabric API चाहिए?</summary><p data-hi="हाँ। उसी Modrinth instance में Fabric API install करो।" data-en="Yes. Install Fabric API in the same Modrinth instance as the mod.">हाँ। उसी Modrinth instance में Fabric API install करो।</p></details>
-<details class="faq"><summary data-hi="क्या Backend के बिना चलेगा?" data-en="Can I use it without a backend?">क्या Backend के बिना चलेगा?</summary><p data-hi="नहीं। Login, friend status, invites और relay के लिए compatible FRIEND online WebSocket backend जरूरी है।" data-en="No. Login, friend presence, invites and relay require a compatible FRIEND online WebSocket backend.">नहीं। Login, friend status, invites और relay के लिए compatible FRIEND online WebSocket backend जरूरी है।</p></details>
-<details class="faq"><summary data-hi="कौन-से Minecraft versions supported हैं?" data-en="Which Minecraft versions are supported?">कौन-से Minecraft versions supported हैं?</summary><p data-hi="Current CI build Minecraft Java 1.21.1 और 1.21.11 के लिए Fabric के साथ तैयार होता है।" data-en="The current CI build targets Minecraft Java 1.21.1 and 1.21.11 with Fabric.">Current CI build Minecraft Java 1.21.1 और 1.21.11 के लिए Fabric के साथ तैयार होता है।</p></details>
-</div></div></section>
+ </section>
+
+ <section class="trust-row"><div class="wrap trust-grid">
+  <div class="trust-item"><span class="trust-icon">♙</span> Username discovery</div>
+  <div class="trust-item"><span class="trust-icon">▣</span> Real Minecraft skins</div>
+  <div class="trust-item"><span class="trust-icon">◉</span> Live player status</div>
+  <div class="trust-item"><span class="trust-icon">⇄</span> World invitations</div>
+ </div></section>
+
+ <section class="section" id="features">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">MADE FOR YOUR CREW</span><h2>Everything you need to find your friends.</h2><p>FRIEND online brings your player list, friend requests and game invitations into the Minecraft Java experience.</p></div>
+   <div class="features">
+    <article class="feature"><div class="feature-icon">⌕</div><h3>Find Players by Username</h3><p>Search registered FRIEND online accounts by Minecraft username. Find a player before sending a friend request.</p></article>
+    <article class="feature"><div class="feature-icon">▣</div><h3>Real Minecraft Skin Faces</h3><p>See the player's actual Java skin head next to their username. Skins are resolved through Mojang's profile and Minecraft skin services.</p></article>
+    <article class="feature"><div class="feature-icon">◉</div><h3>Online & In-Game Status</h3><p>See whether a registered player is online, currently in-game or offline. Presence updates while players are connected.</p></article>
+    <article class="feature"><div class="feature-icon">♙</div><h3>Friend Requests</h3><p>Send a request, accept incoming requests, remove friends or block unwanted accounts.</p></article>
+    <article class="feature"><div class="feature-icon">✉</div><h3>World & Server Invites</h3><p>Invite an accepted friend to your singleplayer world or to the multiplayer server you are playing on.</p></article>
+    <article class="feature"><div class="feature-icon">🔒</div><h3>Private Account Credentials</h3><p>The player directory displays usernames and presence only. Account passwords are not shared with other players.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="section alt" id="players">
+  <div class="wrap directory-grid">
+   <div class="directory-copy">
+    <span class="kicker">THE PLAYER DIRECTORY</span>
+    <h2>Search a username. See the player.</h2>
+    <p>Open the Players tab in Minecraft, enter a username and search. FRIEND online shows the account's Minecraft skin face and current presence, so you can recognise the right player.</p>
+    <ul class="check-list">
+     <li><span class="check">✓</span><span>Registered usernames from the same FRIEND online backend.</span></li>
+     <li><span class="check">✓</span><span>Real Java skin head previews where Mojang has a profile and skin.</span></li>
+     <li><span class="check">✓</span><span>Online, In-game and Offline status.</span></li>
+     <li><span class="check">✓</span><span>Add, accept or manage friends directly inside Minecraft.</span></li>
+    </ul>
+    <p class="meta">Important: downloading the mod does not automatically register a player. Players appear after they create an account and connect to the same backend.</p>
+   </div>
+   <div class="preview-frame"><img src="./assets/players-preview.svg" alt="Illustrative preview of the FRIEND online Players screen showing usernames, skin heads and player status" width="920" height="540"></div>
+  </div>
+ </section>
+
+ <section class="section" id="install">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">QUICK SETUP</span><h2>Get started in four steps.</h2><p>Install the version that matches your Minecraft Java and Fabric instance.</p></div>
+   <div class="steps">
+    <article class="step"><span class="step-number">STEP 01</span><h3>Install Fabric</h3><p>Use Fabric Loader for Minecraft Java 1.21.1 or 1.21.11. Install Fabric API in the same instance.</p></article>
+    <article class="step"><span class="step-number">STEP 02</span><h3>Download the Mod</h3><p>Choose your Minecraft version below. Download the matching ZIP from the latest successful GitHub Actions build.</p></article>
+    <article class="step"><span class="step-number">STEP 03</span><h3>Add the JAR</h3><p>Extract the ZIP and place the FRIEND online JAR into your Modrinth or Minecraft instance's mods folder.</p></article>
+    <article class="step"><span class="step-number">STEP 04</span><h3>Register & Find Friends</h3><p>Launch Minecraft, open FRIEND online, enter your backend URL, register a username and search for other registered players.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="section downloads alt" id="download">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">DOWNLOAD</span><h2>Choose your Minecraft version.</h2><p>Both versions are built by the project's GitHub Actions workflow. The download page contains the latest successful artifacts.</p></div>
+   <div class="version-grid">
+    <article class="version"><span class="version-badge">FABRIC • JAVA EDITION</span><h3>Minecraft 1.21.1</h3><p>Download the FRIEND online mod build for your 1.21.1 Fabric instance.</p><a class="btn primary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/actions" target="_blank" rel="noopener">Download 1.21.1 ↗</a></article>
+    <article class="version"><span class="version-badge">FABRIC • JAVA EDITION</span><h3>Minecraft 1.21.11</h3><p>Download the FRIEND online mod build for your 1.21.11 Fabric instance.</p><a class="btn primary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/actions" target="_blank" rel="noopener">Download 1.21.11 ↗</a></article>
+   </div>
+   <p class="download-note">Open the latest successful run → Artifacts → download the matching version ZIP → extract it → place the JAR in your instance's mods folder. Do not download the backend ZIP as the Minecraft client mod.</p>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">A WORLD TO SHARE</span><h2>Explore together, one block at a time.</h2><p>Find your people, build your base and invite friends into your adventure.</p></div>
+   <div class="gallery">
+    <div class="gallery-card"><img src="./assets/voxel-adventure.svg" alt="Voxel landscape with two Minecraft-style friends, village, river and portal"><div class="gallery-caption">YOUR WORLD IS BETTER WITH FRIENDS</div></div>
+    <div class="gallery-card small"><img src="./assets/players-preview.svg" alt="FRIEND online in-game player directory preview"><div class="gallery-caption">FIND PLAYERS BY USERNAME</div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="section alt">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">REQUIREMENTS</span><h2>What you need to play.</h2></div>
+   <div class="requirements">
+    <div class="requirement"><strong>Minecraft Java Edition</strong><span>Use one of the currently supported versions: 1.21.1 or 1.21.11.</span></div>
+    <div class="requirement"><strong>Fabric Loader + Fabric API</strong><span>Install both into the same Minecraft instance as the mod.</span></div>
+    <div class="requirement"><strong>Compatible FRIEND online Backend</strong><span>Players must connect to the same public HTTPS/WSS backend to discover and invite each other.</span></div>
+   </div>
+   <div class="notice"><strong>Backend note:</strong> A public hosted FRIEND online backend is not included yet. The backend source is in the main repository and must be deployed with persistent storage before players on different computers can use the same directory and relay.</div>
+  </div>
+ </section>
+
+ <section class="section" id="faq">
+  <div class="wrap">
+   <div class="section-head"><span class="kicker">FAQ</span><h2>Frequently asked questions.</h2></div>
+   <div class="faq-list">
+    <details class="faq"><summary>Will everyone who downloads the mod automatically appear?</summary><p>No. A download cannot identify a player or create an account. A player appears after installing the mod, registering a FRIEND online username and connecting to the same backend. The directory lists registered accounts, not download events.</p></details>
+    <details class="faq"><summary>Do I only need a username?</summary><p>Your public player identity is your Minecraft username. The FRIEND online account also uses a separate account password to protect ownership and prevent other people from impersonating your username. Never use your Microsoft or Minecraft password here.</p></details>
+    <details class="faq"><summary>Will the player's actual Minecraft skin be displayed?</summary><p>The mod looks up the Java username with Mojang and asks Minecraft's skin provider for the profile skin. A face preview appears when Mojang has a matching Java profile and skin. Unrecognised usernames show a placeholder.</p></details>
+    <details class="faq"><summary>Can I find players who are offline?</summary><p>Yes. Registered accounts can remain in the directory while offline. Their status changes to Online or In-game when they connect to the same backend.</p></details>
+    <details class="faq"><summary>Does the mod work on Bedrock Edition?</summary><p>The current builds target Minecraft Java Edition with Fabric. Bedrock Edition is not supported by these builds.</p></details>
+    <details class="faq"><summary>Can I join a friend's singleplayer world?</summary><p>The mod includes world invitations and a WebSocket relay backend. A compatible backend must be deployed, and the complete two-player in-game join still needs final real-world testing before a public Modrinth release.</p></details>
+    <details class="faq"><summary>Is FRIEND online already on Modrinth?</summary><p>Not yet. For now, use the GitHub Actions download above. A public Modrinth release should follow successful live testing.</p></details>
+   </div>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="wrap">
+   <div class="final-cta">
+    <h2>Ready to add friends in Minecraft?</h2>
+    <p>Install FRIEND online, register your username, find other players and start building your next adventure together.</p>
+    <div class="hero-actions" style="justify-content:center;margin-bottom:0"><a class="btn primary" href="#download">Download the Mod</a><a class="btn secondary" href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">Explore on GitHub ↗</a></div>
+   </div>
+  </div>
+ </section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year">2026</span> FRIEND online • Made for Minecraft friends</span><span class="footnav"><a href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">Mod source ↗</a><a href="https://github.com/Kaluajee96/FRIEND-online-website" target="_blank" rel="noopener">Website source ↗</a></span></div></footer>
-<script>
-let language='hi';document.getElementById('lang').addEventListener('click',()=>{language=language==='hi'?'en':'hi';document.documentElement.lang=language;document.querySelectorAll('[data-hi][data-en]').forEach(el=>el.innerHTML=el.dataset[language]);document.getElementById('lang').textContent=language==='hi'?'EN':'हिंदी'});document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+<footer>
+ <div class="wrap footer-row">
+  <span>© <span id="year">2026</span> FRIEND online. Made for Minecraft friends.</span>
+  <div class="footer-links"><a href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE" target="_blank" rel="noopener">Mod Source</a><a href="https://github.com/Kaluajee96/FRIEND-online-website" target="_blank" rel="noopener">Website Source</a><a href="https://github.com/Kaluajee96/ADD-FRIEND-ONLINE/actions" target="_blank" rel="noopener">Builds & Downloads</a></div>
+ </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
