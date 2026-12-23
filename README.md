@@ -1,18 +1,20 @@
-# FRIEND online website
+# FRIEND online — Add Friend Minecraft Mod Website
 
-This is the public landing page for the FRIEND online Minecraft Java + Fabric mod.
+The public, English-only landing page for the FRIEND online Minecraft Java + Fabric mod.
 
 ## Website
-The page is a static Hindi/English site in `index.html`.
+- Live URL: https://kaluajee96.github.io/FRIEND-online-website/
+- Main page: `index.html`
+- Artwork: `assets/voxel-adventure.svg`, `assets/players-preview.svg`
+- Search engine files: `robots.txt`, `sitemap.xml`
+- SEO: canonical URL, SoftwareApplication structured data, English title/description and Open Graph metadata.
 
-## GitHub Pages setup
-1. Open **Settings → Pages** for this repository.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow in `.github/workflows/deploy.yml` deploys the site on pushes to `main`.
-4. Once the first deployment succeeds, the public website URL will appear in the workflow run and Settings → Pages.
+## Publish
+The `.github/workflows/deploy.yml` workflow deploys this repository to GitHub Pages whenever a commit is pushed to `main`.
 
-## Project notes
-- Current CI build targets Minecraft Java 1.21.1 and 1.21.11 with Fabric.
+## Important product facts
+- Current builds target Minecraft Java 1.21.1 and 1.21.11 with Fabric.
 - Fabric API is required.
-- Login, online friends and world relay need a compatible FRIEND online WebSocket backend. A public hosted backend is not included yet.
-- A live two-player Minecraft session still needs final in-game verification.
+- The Players directory lists registered accounts on the same FRIEND online backend. It does not track JAR downloads or automatically identify downloaders.
+- Players need to register and connect to the same compatible WebSocket backend to appear in the directory.
+- A public hosted backend is not included yet. Real two-player world joining still needs final in-game verification.
